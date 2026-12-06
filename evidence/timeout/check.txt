@@ -1,0 +1,1 @@
+PASS · two navigation timeouts · two explicit FAILED results

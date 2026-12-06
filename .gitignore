@@ -1,0 +1,10 @@
+/build/
+/install/
+/log/
+/.python/
+__pycache__/
+*.py[cod]
+/evidence/*
+!/evidence/baseline/
+!/evidence/contention/
+!/evidence/timeout/

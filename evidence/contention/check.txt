@@ -1,0 +1,1 @@
+PASS · exclusive cross-aisle reservation · robot2 resumed after 14.000 simulation seconds

@@ -1,0 +1,3 @@
+order_id,robot_id,result,elapsed_sim_s,wait_sim_s,reason
+O0001,robot1,FAILED,1.19,0.0,navigation timeout
+O0002,robot2,FAILED,1.184,0.0,navigation timeout

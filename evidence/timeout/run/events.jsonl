@@ -1,0 +1,11 @@
+{"sim_s": 7.6, "event": "FLEET_READY", "robot": null, "order": null}
+{"sim_s": 7.61, "event": "SUBMITTED", "robot": null, "order": "O0001", "pickup": "P1", "dropoff": "D1", "priority": 1}
+{"sim_s": 7.616, "event": "SUBMITTED", "robot": null, "order": "O0002", "pickup": "P2", "dropoff": "D2", "priority": 1}
+{"sim_s": 7.8, "event": "ASSIGNED", "robot": "robot1", "order": "O0001"}
+{"sim_s": 7.8, "event": "GOAL_SENT", "robot": "robot1", "order": "O0001", "station": "P1"}
+{"sim_s": 7.8, "event": "ASSIGNED", "robot": "robot2", "order": "O0002"}
+{"sim_s": 7.8, "event": "GOAL_SENT", "robot": "robot2", "order": "O0002", "station": "P2"}
+{"sim_s": 8.6, "event": "NAVIGATION_TIMEOUT", "robot": "robot1", "order": "O0001"}
+{"sim_s": 8.6, "event": "NAVIGATION_TIMEOUT", "robot": "robot2", "order": "O0002"}
+{"sim_s": 8.8, "event": "FAILED", "robot": "robot1", "order": "O0001", "reason": "navigation timeout", "elapsed_sim_s": 1.19, "wait_sim_s": 0.0}
+{"sim_s": 8.8, "event": "FAILED", "robot": "robot2", "order": "O0002", "reason": "navigation timeout", "elapsed_sim_s": 1.184, "wait_sim_s": 0.0}

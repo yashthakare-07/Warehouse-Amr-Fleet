@@ -1,0 +1,2 @@
+PASS · 2 completed orders · 4 successful Nav2 goals · 285 Gazebo samples
+Minimum center separation 2.941 m · maximum sample interval 0.116 s

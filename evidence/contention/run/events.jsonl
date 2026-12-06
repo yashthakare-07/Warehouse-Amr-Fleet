@@ -1,0 +1,21 @@
+{"sim_s": 8.0, "event": "FLEET_READY", "robot": null, "order": null}
+{"sim_s": 8.004, "event": "SUBMITTED", "robot": null, "order": "O0001", "pickup": "P1", "dropoff": "D1", "priority": 1}
+{"sim_s": 8.006, "event": "SUBMITTED", "robot": null, "order": "O0002", "pickup": "P2", "dropoff": "D2", "priority": 1}
+{"sim_s": 8.2, "event": "ASSIGNED", "robot": "robot1", "order": "O0001"}
+{"sim_s": 8.2, "event": "GOAL_SENT", "robot": "robot1", "order": "O0001", "station": "P1"}
+{"sim_s": 8.2, "event": "ASSIGNED", "robot": "robot2", "order": "O0002"}
+{"sim_s": 8.2, "event": "GOAL_SENT", "robot": "robot2", "order": "O0002", "station": "P2"}
+{"sim_s": 11.8, "event": "PICKUP_ARRIVAL", "robot": "robot1", "order": "O0001", "action_status": 4}
+{"sim_s": 11.8, "event": "PICKUP_ARRIVAL", "robot": "robot2", "order": "O0002", "action_status": 4}
+{"sim_s": 13.8, "event": "RESERVED", "robot": "robot1", "order": "O0001", "zone": "cross_aisle"}
+{"sim_s": 13.8, "event": "GOAL_SENT", "robot": "robot1", "order": "O0001", "station": "D1"}
+{"sim_s": 13.8, "event": "WAITING", "robot": "robot2", "order": "O0002", "zone": "cross_aisle"}
+{"sim_s": 25.8, "event": "DROPOFF_ARRIVAL", "robot": "robot1", "order": "O0001", "action_status": 4}
+{"sim_s": 27.8, "event": "RELEASED", "robot": "robot1", "order": "O0001", "zone": "cross_aisle"}
+{"sim_s": 27.8, "event": "COMPLETED", "robot": "robot1", "order": "O0001", "reason": "", "elapsed_sim_s": 19.796, "wait_sim_s": 0.0}
+{"sim_s": 27.8, "event": "RESUMED", "robot": "robot2", "order": "O0002", "zone": "cross_aisle"}
+{"sim_s": 27.8, "event": "RESERVED", "robot": "robot2", "order": "O0002", "zone": "cross_aisle"}
+{"sim_s": 27.8, "event": "GOAL_SENT", "robot": "robot2", "order": "O0002", "station": "D2"}
+{"sim_s": 39.8, "event": "DROPOFF_ARRIVAL", "robot": "robot2", "order": "O0002", "action_status": 4}
+{"sim_s": 41.8, "event": "RELEASED", "robot": "robot2", "order": "O0002", "zone": "cross_aisle"}
+{"sim_s": 41.8, "event": "COMPLETED", "robot": "robot2", "order": "O0002", "reason": "", "elapsed_sim_s": 33.794, "wait_sim_s": 14.0}

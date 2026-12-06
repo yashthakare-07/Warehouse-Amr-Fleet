@@ -1,0 +1,13 @@
+robots:
+  robot1: [-3.2, -1.55, 0.0]
+  robot2: [-3.2, 1.55, 0.0]
+pickups:
+  P1: [-1.8, -1.55, 0.0]
+  P2: [-1.8, 1.55, 0.0]
+dropoffs:
+  D1: [2.6, -1.55, 0.0]
+  D2: [2.6, 1.55, 0.0]
+service_seconds: 2.0
+goal_timeout: 100.0
+# Both drop-off legs traverse the central cross-aisle. Lock before departure and hold through unload.
+reservation_groups: {D1: cross_aisle, D2: cross_aisle}

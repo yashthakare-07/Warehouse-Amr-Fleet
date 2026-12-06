@@ -1,0 +1,350 @@
+<sdf version="1.9">
+  <world name="warehouse">
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <physics name="step" type="ignored">
+      <max_step_size>0.002</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <light name="sun" type="directional">
+      <direction>-0.3 0.4 -1</direction>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+    </light>
+    <model name="floor">
+      <static>true</static>
+      <pose>0 0 -0.05 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>10 8 0.1</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>10 8 0.1</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.65 0.65 0.65 1</ambient>
+            <diffuse>0.65 0.65 0.65 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="end_0">
+      <static>true</static>
+      <pose>0 -3.6 0.5 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>9.2 0.1 1</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>9.2 0.1 1</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.6 0.6 0.6 1</ambient>
+            <diffuse>0.6 0.6 0.6 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="end_1">
+      <static>true</static>
+      <pose>0 3.6 0.5 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>9.2 0.1 1</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>9.2 0.1 1</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.6 0.6 0.6 1</ambient>
+            <diffuse>0.6 0.6 0.6 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="side_0">
+      <static>true</static>
+      <pose>-4.55 0 0.5 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.1 7.2 1</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1 7.2 1</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.6 0.6 0.6 1</ambient>
+            <diffuse>0.6 0.6 0.6 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="side_1">
+      <static>true</static>
+      <pose>4.55 0 0.5 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.1 7.2 1</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1 7.2 1</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.6 0.6 0.6 1</ambient>
+            <diffuse>0.6 0.6 0.6 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rack_0_0">
+      <static>true</static>
+      <pose>-2.25 -2.9 0.6 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.32 0.45 0.60 1</ambient>
+            <diffuse>0.32 0.45 0.60 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rack_0_1">
+      <static>true</static>
+      <pose>2.25 -2.9 0.6 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.32 0.45 0.60 1</ambient>
+            <diffuse>0.32 0.45 0.60 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rack_1_0">
+      <static>true</static>
+      <pose>-2.25 0 0.6 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.32 0.45 0.60 1</ambient>
+            <diffuse>0.32 0.45 0.60 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rack_1_1">
+      <static>true</static>
+      <pose>2.25 0 0.6 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.32 0.45 0.60 1</ambient>
+            <diffuse>0.32 0.45 0.60 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rack_2_0">
+      <static>true</static>
+      <pose>-2.25 2.9 0.6 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.32 0.45 0.60 1</ambient>
+            <diffuse>0.32 0.45 0.60 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rack_2_1">
+      <static>true</static>
+      <pose>2.25 2.9 0.6 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.7 0.6 1.2</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.32 0.45 0.60 1</ambient>
+            <diffuse>0.32 0.45 0.60 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="P1">
+      <static>true</static>
+      <pose>-1.8 -1.55 0.002 0 0 0</pose>
+      <link name="body">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.6 0.6 0.004</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.15 0.65 0.35 1</ambient>
+            <diffuse>0.15 0.65 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="P2">
+      <static>true</static>
+      <pose>-1.8 1.55 0.002 0 0 0</pose>
+      <link name="body">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.6 0.6 0.004</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.15 0.65 0.35 1</ambient>
+            <diffuse>0.15 0.65 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="D1">
+      <static>true</static>
+      <pose>2.6 -1.55 0.002 0 0 0</pose>
+      <link name="body">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.6 0.6 0.004</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.85 0.45 0.12 1</ambient>
+            <diffuse>0.85 0.45 0.12 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="D2">
+      <static>true</static>
+      <pose>2.6 1.55 0.002 0 0 0</pose>
+      <link name="body">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.6 0.6 0.004</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.85 0.45 0.12 1</ambient>
+            <diffuse>0.85 0.45 0.12 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

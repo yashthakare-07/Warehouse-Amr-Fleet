@@ -1,0 +1,7 @@
+string pickup
+string dropoff
+int32 priority
+---
+bool accepted
+string order_id
+string message
