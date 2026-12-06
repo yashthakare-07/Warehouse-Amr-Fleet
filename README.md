@@ -12,9 +12,9 @@
 ![Flask](https://img.shields.io/badge/Flask-Dashboard-000000?logo=flask&logoColor=white)
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)
 
-![Autonomous warehouse fleet demo (2 min 23 s)](media/warehouse-demo.gif)
-
 </div>
+
+![Autonomous warehouse fleet demo](media/warehouse-demo.gif)
 
 ---
 
